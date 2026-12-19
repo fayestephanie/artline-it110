@@ -1,0 +1,919 @@
+{
+  "tradition": [
+    {
+      "id": 94612,
+      "accession_number": "1915.117",
+      "share_license_status": "CC0",
+      "title": "Ducks under Reeds",
+      "creation_date": "1400s",
+      "creation_date_earliest": 1400,
+      "creation_date_latest": 1499,
+      "culture": [
+        "China, Ming dynasty (1368–1644)"
+      ],
+      "technique": "hanging scroll; ink and color on silk",
+      "url": "https://clevelandart.org/art/1915.117",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1915.117/1915.117_web.jpg",
+          "width": "603",
+          "height": "893",
+          "filesize": "343552",
+          "filename": "1915.117_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1915.117/1915.117_print.jpg",
+          "width": "2296",
+          "height": "3400",
+          "filesize": "5318603",
+          "filename": "1915.117_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1915.117/1915.117_full.tif",
+          "width": "4132",
+          "height": "6120",
+          "filesize": "75895536",
+          "filename": "1915.117_full.tif"
+        }
+      },
+      "creators": [],
+      "has_conservation_images": false
+    },
+    {
+      "id": 97138,
+      "accession_number": "1916.778",
+      "share_license_status": "CC0",
+      "title": "Virgin and Child",
+      "creation_date": "1400s",
+      "creation_date_earliest": 1400,
+      "creation_date_latest": 1499,
+      "culture": [
+        "Byzantine (Dalmatian?), 15th century"
+      ],
+      "technique": "tempera and gold on wood",
+      "url": "https://clevelandart.org/art/1916.778",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.778/1916.778_web.jpg",
+          "width": "683",
+          "height": "893",
+          "filesize": "134763",
+          "filename": "1916.778_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.778/1916.778_print.jpg",
+          "width": "2601",
+          "height": "3400",
+          "filesize": "1960622",
+          "filename": "1916.778_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.778/1916.778_full.tif",
+          "width": "5212",
+          "height": "6813",
+          "filesize": "106551912",
+          "filename": "1916.778_full.tif"
+        }
+      },
+      "creators": [],
+      "has_conservation_images": false
+    },
+    {
+      "id": 97192,
+      "accession_number": "1916.826",
+      "share_license_status": "CC0",
+      "title": "Virgin and Child",
+      "creation_date": "1400s",
+      "creation_date_earliest": 1400,
+      "creation_date_latest": 1499,
+      "culture": [
+        "Italy"
+      ],
+      "technique": "oil on wood",
+      "url": "https://clevelandart.org/art/1916.826",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.826/1916.826_web.jpg",
+          "width": "627",
+          "height": "893",
+          "filesize": "115798",
+          "filename": "1916.826_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.826/1916.826_print.jpg",
+          "width": "2387",
+          "height": "3400",
+          "filesize": "1638188",
+          "filename": "1916.826_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.826/1916.826_full.tif",
+          "width": "5503",
+          "height": "7838",
+          "filesize": "129421504",
+          "filename": "1916.826_full.tif"
+        }
+      },
+      "creators": [
+        {
+          "id": 2097,
+          "description": "Lorenzo di Credi (Italian, 1459–1537)",
+          "extent": null,
+          "qualifier": "follower of",
+          "role": "artist",
+          "use_in_caption": true,
+          "include_extent": false,
+          "weight": 1,
+          "biography": null,
+          "name_in_original_language": null,
+          "name": "Lorenzo di Credi",
+          "origin": "(Italian, 1459–1537)",
+          "birth_year": "1459",
+          "death_year": "1537",
+          "gender": "male",
+          "last_updated_in_athena": "2022-09-21T17:19:49.623"
+        }
+      ],
+      "has_conservation_images": false
+    },
+    {
+      "id": 100558,
+      "accession_number": "1919.973",
+      "share_license_status": "CC0",
+      "title": "Monju as a Child (Chigo Monju)",
+      "creation_date": "early 1400s",
+      "creation_date_earliest": 1400,
+      "creation_date_latest": 1440,
+      "culture": [
+        "Japan, Muromachi period (1392–1573)"
+      ],
+      "technique": "hanging scroll; ink, color, and gold on silk",
+      "url": "https://clevelandart.org/art/1919.973",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1919.973/1919.973_web.jpg",
+          "width": "438",
+          "height": "900",
+          "filesize": "112603",
+          "filename": "1919.973_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1919.973/1919.973_print.jpg",
+          "width": "1653",
+          "height": "3400",
+          "filesize": "1517491",
+          "filename": "1919.973_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1919.973/1919.973_full.tif",
+          "width": "3825",
+          "height": "7866",
+          "filesize": "90291252",
+          "filename": "1919.973_full.tif"
+        }
+      },
+      "creators": [],
+      "has_conservation_images": false
+    },
+    {
+      "id": 106094,
+      "accession_number": "1924.199",
+      "share_license_status": "CC0",
+      "title": "Virgin and Child Adored by Saints Mary Magdalene and Nicolas of Bari;  Christ Crucified with the Virgin and Saint John the Evangelist",
+      "creation_date": "1400s",
+      "creation_date_earliest": 1400,
+      "creation_date_latest": 1499,
+      "culture": [
+        "Italy, Siena"
+      ],
+      "technique": "tempera and gold on wood",
+      "url": "https://clevelandart.org/art/1924.199",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.199/1924.199_web.jpg",
+          "width": "458",
+          "height": "893",
+          "filesize": "366659",
+          "filename": "1924.199_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.199/1924.199_print.jpg",
+          "width": "1745",
+          "height": "3400",
+          "filesize": "5204287",
+          "filename": "1924.199_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1924.199/1924.199_full.tif",
+          "width": "3010",
+          "height": "5866",
+          "filesize": "53001564",
+          "filename": "1924.199_full.tif"
+        }
+      },
+      "creators": [
+        {
+          "id": 2258,
+          "description": "Sano di Pietro (Italian, 1406–1481)",
+          "extent": null,
+          "qualifier": null,
+          "role": "artist",
+          "use_in_caption": true,
+          "include_extent": false,
+          "weight": 1,
+          "biography": null,
+          "name_in_original_language": null,
+          "name": "Sano di Pietro",
+          "origin": "(Italian, 1406–1481)",
+          "birth_year": "1406",
+          "death_year": "1481",
+          "gender": "male",
+          "last_updated_in_athena": "2022-09-21T17:13:15.82"
+        }
+      ],
+      "has_conservation_images": false
+    },
+    {
+      "id": 109029,
+      "accession_number": "1927.197",
+      "share_license_status": "CC0",
+      "title": "A Bishop Saint with a Donor (Saint Louis of Toulouse?)",
+      "creation_date": "early 1400s",
+      "creation_date_earliest": 1400,
+      "creation_date_latest": 1420,
+      "culture": [
+        "Spain, Catalonia, early 15th century"
+      ],
+      "technique": "tempera with raised and gilded gesso on wood",
+      "url": "https://clevelandart.org/art/1927.197",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1927.197/1927.197_web.jpg",
+          "width": "660",
+          "height": "893",
+          "filesize": "496206",
+          "filename": "1927.197_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1927.197/1927.197_print.jpg",
+          "width": "2513",
+          "height": "3400",
+          "filesize": "7309319",
+          "filename": "1927.197_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1927.197/1927.197_full.tif",
+          "width": "5100",
+          "height": "6900",
+          "filesize": "105608476",
+          "filename": "1927.197_full.tif"
+        }
+      },
+      "creators": [],
+      "has_conservation_images": false
+    }
+  ],
+  "observation": [
+    {
+      "id": 172785,
+      "accession_number": "1915.217",
+      "share_license_status": "CC0",
+      "title": "Landscape",
+      "creation_date": "1800s",
+      "creation_date_earliest": 1800,
+      "creation_date_latest": 1899,
+      "culture": [
+        "Japan, Edo period (1615–1868) or Korea, Joseon dynasty (1392–1910)"
+      ],
+      "technique": "Ink and color on paper",
+      "url": "https://clevelandart.org/art/1915.217",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1915.217/1915.217_web.jpg",
+          "width": "447",
+          "height": "893",
+          "filesize": "317281",
+          "filename": "1915.217_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1915.217/1915.217_print.jpg",
+          "width": "1701",
+          "height": "3400",
+          "filesize": "3764632",
+          "filename": "1915.217_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1915.217/1915.217_full.tif",
+          "width": "2963",
+          "height": "5921",
+          "filesize": "52664372",
+          "filename": "1915.217_full.tif"
+        }
+      },
+      "creators": [],
+      "has_conservation_images": false
+    },
+    {
+      "id": 95080,
+      "accession_number": "1915.617",
+      "share_license_status": "CC0",
+      "title": "Insects and Flowers",
+      "creation_date": "c. 1900",
+      "creation_date_earliest": 1800,
+      "creation_date_latest": 1915,
+      "culture": [
+        "China, Qing dynasty (1644-1911) or Republican period (1912-49)"
+      ],
+      "technique": "Handscroll; ink and color on paper",
+      "url": "https://clevelandart.org/art/1915.617",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1915.617/1915.617_web.jpg",
+          "width": "1263",
+          "height": "42",
+          "filesize": "45837",
+          "filename": "1915.617_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1915.617/1915.617_print.jpg",
+          "width": "3400",
+          "height": "112",
+          "filesize": "263180",
+          "filename": "1915.617_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1915.617/1915.617_full.tif",
+          "width": "30000",
+          "height": "984",
+          "filesize": "88579988",
+          "filename": "1915.617_full.tif"
+        }
+      },
+      "creators": [],
+      "has_conservation_images": false
+    },
+    {
+      "id": 97267,
+      "accession_number": "1916.903",
+      "share_license_status": "CC0",
+      "title": "James G. McKinney",
+      "creation_date": "early 1800s",
+      "creation_date_earliest": 1800,
+      "creation_date_latest": 1827,
+      "culture": [
+        "United States"
+      ],
+      "technique": "oil on canvas",
+      "url": "https://clevelandart.org/art/1916.903",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.903/1916.903_web.jpg",
+          "width": "714",
+          "height": "893",
+          "filesize": "403036",
+          "filename": "1916.903_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.903/1916.903_print.jpg",
+          "width": "2719",
+          "height": "3400",
+          "filesize": "5565872",
+          "filename": "1916.903_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.903/1916.903_full.tif",
+          "width": "3684",
+          "height": "4606",
+          "filesize": "50928856",
+          "filename": "1916.903_full.tif"
+        }
+      },
+      "creators": [
+        {
+          "id": 2454,
+          "description": "Matthew Harris Jouett (American, 1787/88–1827)",
+          "extent": null,
+          "qualifier": null,
+          "role": "artist",
+          "use_in_caption": true,
+          "include_extent": false,
+          "weight": 1,
+          "biography": null,
+          "name_in_original_language": null,
+          "name": "Matthew Harris Jouett",
+          "origin": "(American, 1787/88–1827)",
+          "birth_year": "1787",
+          "death_year": "1827",
+          "gender": "male",
+          "last_updated_in_athena": "2024-09-03T16:36:46.94"
+        }
+      ],
+      "has_conservation_images": false
+    },
+    {
+      "id": 95283,
+      "accession_number": "1916.1052",
+      "share_license_status": "CC0",
+      "title": "The Oak Tree",
+      "creation_date": "19th century",
+      "creation_date_earliest": 1800,
+      "creation_date_latest": 1899,
+      "culture": [
+        "France"
+      ],
+      "technique": "oil on paper mounted on wood panel",
+      "url": "https://clevelandart.org/art/1916.1052",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.1052/1916.1052_web.jpg",
+          "width": "1144",
+          "height": "893",
+          "filesize": "215067",
+          "filename": "1916.1052_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.1052/1916.1052_print.jpg",
+          "width": "3400",
+          "height": "2653",
+          "filesize": "1978722",
+          "filename": "1916.1052_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.1052/1916.1052_full.tif",
+          "width": "7260",
+          "height": "5666",
+          "filesize": "123427460",
+          "filename": "1916.1052_full.tif"
+        }
+      },
+      "creators": [
+        {
+          "id": 1594,
+          "description": "Théodore Rousseau (French, 1812–1867)",
+          "extent": null,
+          "qualifier": "imitator of",
+          "role": "artist",
+          "use_in_caption": true,
+          "include_extent": false,
+          "weight": 1,
+          "biography": "Introduced to landscape painting through his cousin Pau de Saint-Martin (q.v.), Rousseau entered the studio of Jean-Charles-Joseph Rémond (1795-1875) in 1826 and was later taught by history painter Guillaume Lethière (1760-1832). The young artist copied the works of Claude Lorrain (1600-1682) and Dutch seventeenth-century landscape painters at the Louvre, and he was intrigued by contemporary painters such as Constable (q.v.) and Bonington (q.v.). His foremost interest, however, was the study of nature. In 1830 he traveled extensively through the Auvergne and was much inspired by the wilderness of this region. Scheffer (q.v.), who admired Rousseau's nature studies from this period, introduced him to the Paris art circles of Charles Baudelaire and Delacroix (q.v.). In the early 1830s Rousseau also met Corot (q.v.) and became very close friends with Dupré (q.v.). Rousseau exhibited at the Salons of 1831 and 1833-35. After 1836 he began to travel extensively throughout France, notably to the forest of Fontainebleau and to Barbizon, where he would return every year and become the leader of the group of romantic-naturalist artists, the so-called Barbizon School. In the 1850s he also became increasingly involved in the movement to preserve the forest of Fontainebleau from industrialization. From 1836 until 1841 all of Rousseau's works were refused at the Salon because the jury advocated a more classicizing landscape painting. As he was also often passed over for official honors, the artist became known as \"le grand refusé\" and abstained from showing his work at the Salon most of the 1840s. After the 1848 revolution, the new regime under Napoleon III rated his work more favorably, even granting him a first-class medal at the 1849 Salon, so he no longer had to submit his work to the jury. Yet Rousseau had not been awarded the Legion of Honor, an even stronger insult when Dupré received it. In the early 1850s Rousseau befriended Millet (q.v.), and the two often worked together in Barbizon. Rousseau's international breakthrough occurred at the 1855 Exposition Universelle, where his work was exhibited in a gallery that he shared with Decamps (q.v.). Throughout his career, however, the sale of his work was unstable, partly because not showing regularly at the Salon limited his exposure. The artist therefore even had to organize two auctions (1850, 1861) of his works in order to make money, but the results were disappointing. Rousseau exhibited thirteen paintings at the Exposition Universelle of 1867 and figured as president of the jury. Yet because of his animosity with Comte de Nieuwerkerke, directeur-général des musées impériaux, the artist only received a grand medal and not the anticipated highest rank, Officer of the Legion of Honor. The lesser medal was awarded only after heavy protest from Rousseau's friends, five months before his death, and Nieuwerkerke had the last word, refusing to honor the artist with a posthumous retrospective as would have been expected. Although Barbizon painters such as Rousseau are noted for their study from nature, many worked on their larger canvases in the studio. And even though his art was still rooted in a romantic spirit, Rousseau's plein-air studies and his preoccupation with the rendering of specific light effects were instrumental for the development of impressionism.",
+          "name_in_original_language": null,
+          "name": "Théodore Rousseau",
+          "origin": "(French, 1812–1867)",
+          "birth_year": "1812",
+          "death_year": "1867",
+          "gender": "male",
+          "last_updated_in_athena": "2022-09-21T17:13:06.24"
+        }
+      ],
+      "has_conservation_images": false
+    },
+    {
+      "id": 98709,
+      "accession_number": "1918.404",
+      "share_license_status": "CC0",
+      "title": "Triptych with Christ, the Virgin, and St. John the Evangelist",
+      "creation_date": "1800s",
+      "creation_date_earliest": 1800,
+      "creation_date_latest": 1899,
+      "culture": [
+        "Russia"
+      ],
+      "technique": "pigment on wood, in cloisonné enamelled insert",
+      "url": "https://clevelandart.org/art/1918.404",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1918.404/1918.404_web.jpg",
+          "width": "900",
+          "height": "495",
+          "filesize": "241827",
+          "filename": "1918.404_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1918.404/1918.404_print.jpg",
+          "width": "3400",
+          "height": "1871",
+          "filesize": "1930112",
+          "filename": "1918.404_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1918.404/1918.404_full.tif",
+          "width": "10316",
+          "height": "5678",
+          "filesize": "82484900",
+          "filename": "1918.404_full.tif"
+        }
+      },
+      "creators": [],
+      "has_conservation_images": false
+    },
+    {
+      "id": 98710,
+      "accession_number": "1918.404.a",
+      "share_license_status": "CC0",
+      "title": "Christ",
+      "creation_date": "1800s",
+      "creation_date_earliest": 1800,
+      "creation_date_latest": 1899,
+      "culture": [
+        "Russia"
+      ],
+      "technique": "pigment on wood, in cloisonné enamelled insert",
+      "url": "https://clevelandart.org/art/1918.404.a",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1918.404.a/1918.404.a_web.jpg",
+          "width": "650",
+          "height": "900",
+          "filesize": "347669",
+          "filename": "1918.404.a_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1918.404.a/1918.404.a_print.jpg",
+          "width": "2456",
+          "height": "3400",
+          "filesize": "3102229",
+          "filename": "1918.404.a_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1918.404.a/1918.404.a_full.tif",
+          "width": "6490",
+          "height": "8986",
+          "filesize": "174986672",
+          "filename": "1918.404.a_full.tif"
+        }
+      },
+      "creators": [],
+      "has_conservation_images": false
+    }
+  ],
+  "experiment": [
+    {
+      "id": 97298,
+      "accession_number": "1916.930",
+      "share_license_status": "CC0",
+      "title": "Edge of the Woods",
+      "creation_date": "c. 1890s",
+      "creation_date_earliest": 1890,
+      "creation_date_latest": 1899,
+      "culture": [
+        "United States, Ohio, Cleveland"
+      ],
+      "technique": "oil on canvas",
+      "url": "https://clevelandart.org/art/1916.930",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.930/1916.930_web.jpg",
+          "width": "1246",
+          "height": "893",
+          "filesize": "914252",
+          "filename": "1916.930_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.930/1916.930_print.jpg",
+          "width": "3400",
+          "height": "2436",
+          "filesize": "6740949",
+          "filename": "1916.930_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1916.930/1916.930_full.tif",
+          "width": "4803",
+          "height": "3442",
+          "filesize": "49632268",
+          "filename": "1916.930_full.tif"
+        }
+      },
+      "creators": [
+        {
+          "id": 4522,
+          "description": "John Semon (American, 1852–1917)",
+          "extent": null,
+          "qualifier": null,
+          "role": "artist",
+          "use_in_caption": true,
+          "include_extent": false,
+          "weight": 1,
+          "biography": null,
+          "name_in_original_language": null,
+          "name": "John Semon",
+          "origin": "(American, 1852–1917)",
+          "birth_year": "1852",
+          "death_year": "1917",
+          "gender": "male",
+          "last_updated_in_athena": "2022-09-21T17:13:47.26"
+        }
+      ],
+      "has_conservation_images": false
+    },
+    {
+      "id": 101461,
+      "accession_number": "1920.254",
+      "share_license_status": "CC0",
+      "title": "Portrait of My Daughter Alice",
+      "creation_date": "c. 1895",
+      "creation_date_earliest": 1890,
+      "creation_date_latest": 1900,
+      "culture": [
+        "United States"
+      ],
+      "technique": "oil on canvas",
+      "url": "https://clevelandart.org/art/1920.254",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1920.254/1920.254_web.jpg",
+          "width": "592",
+          "height": "893",
+          "filesize": "73546",
+          "filename": "1920.254_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1920.254/1920.254_print.jpg",
+          "width": "2253",
+          "height": "3400",
+          "filesize": "1114714",
+          "filename": "1920.254_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1920.254/1920.254_full.tif",
+          "width": "3933",
+          "height": "5935",
+          "filesize": "70051624",
+          "filename": "1920.254_full.tif"
+        }
+      },
+      "creators": [
+        {
+          "id": 3071,
+          "description": "William Merritt Chase (American, 1849–1916)",
+          "extent": null,
+          "qualifier": null,
+          "role": "artist",
+          "use_in_caption": true,
+          "include_extent": false,
+          "weight": 1,
+          "biography": null,
+          "name_in_original_language": null,
+          "name": "William Merritt Chase",
+          "origin": "(American, 1849–1916)",
+          "birth_year": "1849",
+          "death_year": "1916",
+          "gender": "male",
+          "last_updated_in_athena": "2022-09-21T17:13:29.527"
+        }
+      ],
+      "has_conservation_images": false
+    },
+    {
+      "id": 115405,
+      "accession_number": "1936.19",
+      "share_license_status": "CC0",
+      "title": "The Pigeon Tower at Bellevue",
+      "creation_date": "1890",
+      "creation_date_earliest": 1890,
+      "creation_date_latest": 1890,
+      "culture": [
+        "France"
+      ],
+      "technique": "oil on fabric",
+      "url": "https://clevelandart.org/art/1936.19",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1936.19/1936.19_web.jpg",
+          "width": "900",
+          "height": "723",
+          "filesize": "263547",
+          "filename": "1936.19_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1936.19/1936.19_print.jpg",
+          "width": "3400",
+          "height": "2733",
+          "filesize": "4151430",
+          "filename": "1936.19_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1936.19/1936.19_full.tif",
+          "width": "14104",
+          "height": "11338",
+          "filesize": "479765284",
+          "filename": "1936.19_full.tif"
+        }
+      },
+      "creators": [
+        {
+          "id": 1754,
+          "description": "Paul Cezanne (French, 1839–1906)",
+          "extent": null,
+          "qualifier": null,
+          "role": "artist",
+          "use_in_caption": true,
+          "include_extent": false,
+          "weight": 1,
+          "biography": "The son of a wealthy banker, Cézanne began his studies in Aix-en-Provence at the École Saint-Joseph in 1849, then attended the Collège Bourbon from 1852 until 1858. Émile Zola, the future author, was to become one of his closest friends. Cézanne enrolled at the École Gratuite de Dessin in 1857, entering the studio of Joseph Gibert (1806-1884). Two years later, complying with his father's wishes, he began studying law at the Université d'Aix while still at the École Gratuite de Dessin. In 1861 Cézanne finally left law school and followed Zola to Paris where he met Pissarro (q.v.) at the Académie Suisse. Probably after his failure to enter the École des Beaux-Arts, he returned to Aix and began working at his father's bank. In 1862, however, Cézanne returned to Paris, where he studied at the Académie Suisse and copied the works of the Old Masters in the Louvre. The works he produced during this period reflect the influence of Spanish painters such as Ribera (1591-1562) and Zurbarán (1598-1664), and other predecessors such as Delacroix (q.v.). His submissions to the Salons of 1865 through 1870 (and even through 1881) did not receive the jury's approval; the reinstatement of the Salon des Refusés was repeatedly but unsuccessfully demanded. Cézanne traveled often between Aix and Paris until 1870. To escape the Franco-Prussian War (1870-71) he stayed in the south in L'Estaque, along with his mistress, Hortense Fiquet, whom he had met in 1869. Cézanne moved back north to Pontoise with Hortense and his son, Paul, in 1872 and worked with Pissarro and met Dr. Paul Gachet. The following year he moved again to nearby Auvers-sur-Oise with his family, continuing his work with Pissarro. In 1874 and 1877 Cézanne participated in the first and third impressionist exhibitions, but the severe criticism of his works led him to abstain from using this venue again. In 1878 his father learned of the existence of Hortense and Paul, who at that point were living in Marseille, and threatened to discontinue his allowance. While in the Midi, Cézanne often worked with Monticelli (q.v.). His art increasingly matured, and he began concentrating on the order and internal structure within his compositions, limiting his palette. During these years he also met Gauguin (q.v.) and Renoir (q.v.), and always trav-eled, chiefly between Aix and L'Estaque. In 1886 Cézanne married Hortense, his father died, and the inheritance provided him with the financial means to live without constraints. He bought a house in Marlotte near Fontainebleau in 1892. In 1895 he had his first solo show at the gallery of Ambroise Vollard, who two years later bought all the artist's works from his studio near Corbeil. The dealer Paul Durand-Ruel became another important client. Cézanne participated in the Salon des Indépendants in 1899, 1901, and 1902 and exhibited at La Libre Esthétique in Brussels in 1901 and 1904, the Secession in Vienna in 1903, and the Salon d'Automne in 1904-6. He continued to study the underlying structure of nature, at times approaching abstraction by denying traditional perspective and using multiple viewpoints. He also began leaving portions of the canvas bare, giving some works an unfinished appearance. Cézanne's work had a tremendous influence on the artists of his time as well as those of subsequent generations, and he is considered one of the most influential figures in the development of modern art.",
+          "name_in_original_language": null,
+          "name": "Paul Cezanne",
+          "origin": "(French, 1839–1906)",
+          "birth_year": "1839",
+          "death_year": "1906",
+          "gender": "male",
+          "last_updated_in_athena": "2024-02-06T14:19:52.467",
+          "creation_age": 51
+        }
+      ],
+      "has_conservation_images": false
+    },
+    {
+      "id": 117805,
+      "accession_number": "1938.42",
+      "share_license_status": "CC0",
+      "title": "Sweeping Snow",
+      "creation_date": "1890s",
+      "creation_date_earliest": 1890,
+      "creation_date_latest": 1899,
+      "culture": [
+        "United States"
+      ],
+      "technique": "oil on canvas",
+      "url": "https://clevelandart.org/art/1938.42",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1938.42/1938.42_web.jpg",
+          "width": "693",
+          "height": "893",
+          "filesize": "617097",
+          "filename": "1938.42_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1938.42/1938.42_print.jpg",
+          "width": "2640",
+          "height": "3400",
+          "filesize": "8314066",
+          "filename": "1938.42_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1938.42/1938.42_full.tif",
+          "width": "3672",
+          "height": "4729",
+          "filesize": "52127520",
+          "filename": "1938.42_full.tif"
+        }
+      },
+      "creators": [
+        {
+          "id": 3110,
+          "description": "Childe Hassam (American, 1859–1935)",
+          "extent": null,
+          "qualifier": null,
+          "role": "artist",
+          "use_in_caption": true,
+          "include_extent": false,
+          "weight": 1,
+          "biography": null,
+          "name_in_original_language": null,
+          "name": "Childe Hassam",
+          "origin": "(American, 1859–1935)",
+          "birth_year": "1859",
+          "death_year": "1935",
+          "gender": "male",
+          "last_updated_in_athena": "2022-09-21T17:26:30.88"
+        }
+      ],
+      "has_conservation_images": false
+    },
+    {
+      "id": 120286,
+      "accession_number": "1941.14",
+      "share_license_status": "CC0",
+      "title": "Roses in a Vase",
+      "creation_date": "c. 1890",
+      "creation_date_earliest": 1890,
+      "creation_date_latest": 1910,
+      "culture": [
+        "France"
+      ],
+      "technique": "oil on fabric",
+      "url": "https://clevelandart.org/art/1941.14",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1941.14/1941.14_web.jpg",
+          "width": "900",
+          "height": "654",
+          "filesize": "261361",
+          "filename": "1941.14_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1941.14/1941.14_print.jpg",
+          "width": "3400",
+          "height": "2469",
+          "filesize": "3692212",
+          "filename": "1941.14_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1941.14/1941.14_full.tif",
+          "width": "14577",
+          "height": "10586",
+          "filesize": "462967104",
+          "filename": "1941.14_full.tif"
+        }
+      },
+      "creators": [
+        {
+          "id": 1765,
+          "description": "Pierre-Auguste Renoir (French, 1841–1919)",
+          "extent": null,
+          "qualifier": null,
+          "role": "artist",
+          "use_in_caption": true,
+          "include_extent": false,
+          "weight": 1,
+          "biography": "Renoir's parents, a tailor and a dressmaker, moved their family to Paris in 1844. At age thirteen Renoir apprenticed with the porcelain decorators Levy Frères &amp; Cie. He earned money by painting fans, blinds, and murals for cafés. In 1860 he registered to copy Old Master paintings in the Louvre and, the following year, entered the studio of Charles Gleyre (1806-1874), where he met Frédéric Bazille (1841-1870), Monet (q.v.), and Sisley (q.v.). In 1862 he was also accepted at the École des Beaux-Arts. With his friends from Gleyre's studio, he began working en plein air and, during a visit to the forest of Fontainebleau, was introduced to Diaz de la Peña (q.v.). After a failed attempt in 1863, Renoir's first painting was accepted at the Salon of 1864, the same year he painted Cleveland's portrait of Romaine Lacaux. More typical of this early period, however, is the painting Diana the Huntress (1867, National Gallery of Art, Washington, D.C.), which reveals Courbet's (q.v.) influence. Around 1867 Renoir shared a studio with Bazille and Monet, the latter becoming an important influence on his art. Renoir and Monet's comparable impressionist style during this period is evident in two paintings each made at La grenouillère (all four titled La grenouillère, 1869: Nationalmuseum, Stockholm, and Pushkin Museum, Moscow [Renoir]; National Gallery, London, and Metropolitan Museum of Art, New York [Monet]),1 a bathing establishment on the Seine. After Renoir's military service during the Franco-Prussian War (1870-71), Monet introduced him to the dealer Durand-Ruel, who began purchasing his works. Renoir's submissions to the Salon were regularly refused, which encouraged him to participate in the first impressionist exhibition in 1874 and the 1875 auction at Hôtel Drouot, where his works were ridiculed by the critics. At the third impressionist exhibition in 1877, he showed Ball at the Moulin de la Galette (1876, Musée d'Orsay, Paris), in which he addressed a subject of modern life, one of his most characteristic impressionist paintings on a grand scale, with a rich pattern of light and shadow. In 1878 he returned to the Salon and became quite successful, establishing his reputation as a portraitist (1878, Mme Charpentier and her Children, Metropolitan Museum of Art, New York). He continued to use this official venue for the next several years, declining to exhibit with the impressionists. This decision was partly generated by the fact that his newfound clientele would be more appreciative of his participating in the Salon. He was supported by his patrons, particularly the Charpentiers, owners of a publishing house, whose journal La vie moderne furthered Renoir's reputation. After a trip to North Africa and Italy in 1881, he joined Cézanne at L'Estaque. Throughout the 1880s and 1890s Renoir traveled extensively through Brittany, Normandy, Provence, and Spain. In the mid-1880s he began to experiment with more linear contours, the application of thinner paint layers, and smoother brush strokes. This so-called Ingresque period, which had a very mixed reception, lasted for about six years. He then reflected upon the achievements of the Old Masters and favored a more fluid style, after which he returned to using broader brush strokes and more vibrant colors. In 1886 he was given a one-man show by Durand-Ruel. By 1900 Renoir was an established artist: he became Chevalier of the Legion of Honor in 1900 and four years later was honored at the Salon d'Automne with a gallery devoted to his works. Beginning in 1912 he suffered from rheumatism and began using a wheelchair, yet he continued to work until the end of his life. He now often stayed in southern France, where he owned property in Cagnes-sur-Mer. Renoir regularly exhibited his works at the Durand-Ruel and Bernheim-Jeune galleries in Paris, as well as elsewhere in Europe and in the United States.",
+          "name_in_original_language": null,
+          "name": "Pierre-Auguste Renoir",
+          "origin": "(French, 1841–1919)",
+          "birth_year": "1841",
+          "death_year": "1919",
+          "gender": "male",
+          "last_updated_in_athena": "2023-04-24T13:54:07.957"
+        }
+      ],
+      "has_conservation_images": false
+    },
+    {
+      "id": 121358,
+      "accession_number": "1942.122",
+      "share_license_status": "CC0",
+      "title": "Deserted Wharf (The Old Mill at Cos Cob)",
+      "creation_date": "before 1899",
+      "creation_date_earliest": 1890,
+      "creation_date_latest": 1898,
+      "culture": [
+        "United States"
+      ],
+      "technique": "oil on canvas",
+      "url": "https://clevelandart.org/art/1942.122",
+      "images": {
+        "annotation": null,
+        "web": {
+          "url": "https://openaccess-cdn.clevelandart.org/1942.122/1942.122_web.jpg",
+          "width": "750",
+          "height": "893",
+          "filesize": "659357",
+          "filename": "1942.122_web.jpg"
+        },
+        "print": {
+          "url": "https://openaccess-cdn.clevelandart.org/1942.122/1942.122_print.jpg",
+          "width": "1536",
+          "height": "1830",
+          "filesize": "2856056",
+          "filename": "1942.122_print.jpg"
+        },
+        "full": {
+          "url": "https://openaccess-cdn.clevelandart.org/1942.122/1942.122_full.tif",
+          "width": "1536",
+          "height": "1830",
+          "filesize": "8435748",
+          "filename": "1942.122_full.tif"
+        }
+      },
+      "creators": [
+        {
+          "id": 3312,
+          "description": "John Henry Twachtman (American, 1853–1902)",
+          "extent": null,
+          "qualifier": null,
+          "role": "artist",
+          "use_in_caption": true,
+          "include_extent": false,
+          "weight": 1,
+          "biography": null,
+          "name_in_original_language": null,
+          "name": "John Henry Twachtman",
+          "origin": "(American, 1853–1902)",
+          "birth_year": "1853",
+          "death_year": "1902",
+          "gender": "male",
+          "last_updated_in_athena": "2022-09-21T17:32:57.167"
+        }
+      ],
+      "has_conservation_images": false
+    }
+  ]
+}
