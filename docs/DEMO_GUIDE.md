@@ -1,14 +1,14 @@
 # Artline — 10-minute live presentation + 5-minute Q&A
 
-Proposed roles (confirm actual work):
+Group roles:
 - Faye Stephanie Bihag: Project Lead/QA & Technical Lead (Backend)
 - Pauline Alvez: Technical Lead (Frontend)
 - Mary Jane Quisto: Documentation & Styling Lead; shared QA
 
 ## Before entering
-Start PostgreSQL, verify .env, run migrations if needed. Run npm run build, then php artisan serve. Turn GALLERY_BENCHMARK off. Warm pages with php artisan gallery:warm. Open browser at 127.0.0.1:8000 with DevTools ready. Prepare evidence and a demo email/password. If internet breaks, use automatic fallback; GALLERY_OFFLINE=true, config:clear and server restart force a repeatable offline rehearsal.
+Start PostgreSQL, verify .env, run migrations if needed. Use PHP 8.4 and run npm run build (or npm.cmd run build in PowerShell), then php artisan serve. Turn GALLERY_BENCHMARK off. Warm pages with php artisan gallery:warm. Open browser at 127.0.0.1:8000 with DevTools ready. Prepare evidence and a demo email/password. If internet breaks, use automatic fallback; GALLERY_OFFLINE=true, config:clear and server restart force a repeatable offline rehearsal.
 
-| Time | Proposed speaker | What to say/show |
+| Time | Speaker | What to say/show |
 |---|---|---|
 | 0:00–1:00 | Faye | “Artline turns raw museum data into a guided collection, helping viewers compare paintings through time and write their own observations.” Introduce stack and API. |
 | 1:00–2:30 | Pauline | Home, three chronological chapters, contexts, transitions, responsive cards and pagination. Click Chapters 2 & 3 without a full reload. |

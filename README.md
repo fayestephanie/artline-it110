@@ -4,12 +4,12 @@ IT 110: Web Systems and Technologies | Final Project
 
 Artline is a narrative-driven virtual painting gallery powered by the Cleveland Museum of Art's Open Access API. Visitors explore three chronological chapters and register for a private artwork journal. Journal entries retain a museum metadata snapshot and a personal observation, so they survive external data changes.
 
-Group: Faye Stephanie Bihag, Pauline Alvez, Mary Jane Quisto. Section BRGW1 (confirm before submission).  
-Repository: add the actual GitHub URL here and in the final report after pushing.
+Group: Faye Stephanie Bihag, Pauline Alvez, Mary Jane Quisto. Section BRGW1.  
+Repository: [https://github.com/fayestephanie/artline-it110](https://github.com/fayestephanie/artline-it110)
 
 ## 1. Technology
 
-- PHP 8.2+ and Laravel 12; Composer 2; PostgreSQL (local server)
+- PHP 8.4 recommended (Laravel 12 supports PHP 8.2–8.5); Composer 2; PostgreSQL (local server)
 - React 19, Inertia.js 2, Vite 7 and Tailwind CSS 4
 - Node.js 20.19+ or 22.12+ (prefer a supported LTS release)
 - Lucide React icons; PHPUnit tests; optional Playwright browser tests and timings
@@ -21,7 +21,7 @@ The included Laravel 12 skeleton is already initialized. You do **not** need to 
 
 ### A. Check installed tools
 
-Extract the ZIP completely. Open the **Artline** folder in VS Code (the folder containing artisan, composer.json and package.json). Open Terminal > New Terminal.
+Clone the repository or extract the source package. Open the **Artline** folder in VS Code (the folder containing artisan, composer.json and package.json). Open Terminal > New Terminal.
 
 ~~~powershell
 php -v
@@ -181,7 +181,7 @@ The journal stores a server-verified artwork snapshot, not user-supplied metadat
 | PATCH /journal/{entry} | Update own note | Owner only |
 | DELETE /journal/{entry} | Remove own entry | Owner only |
 
-## 5. Test and performance evidence (re-run on presentation machine)
+## 5. Test and performance evidence
 
 ~~~powershell
 php artisan test
@@ -223,37 +223,32 @@ The script measures three samples each: baseline (24 full records/no cache/eager
 
 Manual fallback: Chrome DevTools > Network > disable cache, open /gallery/tradition?mode=baseline, record DOMContentLoaded and Load; repeat 3 times. Repeat /gallery/tradition?mode=cold; then /gallery/tradition for cache. Record source labels and report medians. Capture screenshots. See docs/TEST_CASES.md.
 
-## 6. GitHub and submission
+## 6. Repository and group responsibilities
 
-The archive includes initial AI-assisted source history if the .git directory is extracted. Each member must make their own genuine contributions/commits. Do not claim scaffold commits were written by members. No remote repo has been created.
+Project repository: [https://github.com/fayestephanie/artline-it110](https://github.com/fayestephanie/artline-it110)
 
-1. On github.com, sign in, choose New repository, name it artline-it110 and choose the visibility your instructor requires. Create it WITHOUT README, license, or .gitignore.
-2. In Artline terminal, verify git status and git log --oneline. If .git was not extracted, run git init -b main then commit source.
-3. Configure your real name/email, stage legitimate changes and commit:
+Clone the project:
 
 ~~~powershell
-git config user.name "Your Name"
-git config user.email "your-github-email"
-git add .
-git status
-git commit -m "Review setup, test application and personalize documentation"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/artline-it110.git
-git push -u origin main
+git clone https://github.com/fayestephanie/artline-it110.git
+cd artline-it110
 ~~~
 
-Replace YOUR-USERNAME. If origin exists, use git remote set-url origin with the real URL. Sign in via Git Credential Manager if prompted. Check .env, vendor, node_modules, secrets, logs and database files are NOT staged. Invite groupmates/instructor if private. Verify main is online, copy real URL into README and report, save and push updates.
+See section 2 to install dependencies and configure the local database.
 
-- Push final codebase to main/master **one day before** scheduled presentation.
-- Submit completed PDF using [Last_Names-Section]_FinalProject.pdf.
-- Rehearse live local demo (10 minutes max + 5 minutes Q&A).
-- Confirm section, actual roles/contributions, real GitHub link, and measured performance on your machine. Do not submit placeholders.
+| Member | Role |
+|---|---|
+| Faye Stephanie Bihag | Project Lead / QA and Technical Lead (Backend) |
+| Pauline Alvez | Technical Lead (Frontend) |
+| Mary Jane Quisto | Documentation and Styling Lead |
+
+The repository contains initial AI-assisted scaffold commits and supports collaborative development. The local configuration file (.env), dependencies, build artifacts, logs and database credentials are excluded from version control. Keep the real database password private. See the report for the development verification results and benchmark qualification.
 
 ## 7. Sources and AI disclosure
 
 - Cleveland Museum of Art: [Open access](https://www.clevelandart.org/open-access) and [API](https://openaccess-api.clevelandart.org/). Bundled data/images retrieved Dec 19, 2026, limited to CC0 records. API record IDs and URLs retained.
 - [Laravel 12 skeleton](https://github.com/laravel/laravel/tree/12.x) (MIT): repository framework structure; [Laravel docs](https://laravel.com/docs/12.x); [Inertia docs](https://inertiajs.com/).
 - React, Tailwind CSS, Vite, Lucide, Playwright: open-source dependencies.
-- **AI disclosure:** ChatGPT used to plan the concept, scaffold and implement code, generate tests/documentation and assist verification. Review, understand, personalize, rehearse and document actual contributions. No individual work claims are fabricated.
+- **AI disclosure:** ChatGPT used to plan the concept, scaffold and implement code, generate tests/documentation and assist verification. The group roles are identified above. The initial scaffold commits are identified separately from individual contribution commits.
 
 See docs/SUBMISSION_CHECKLIST.md for rubric, docs/DEMO_GUIDE.md for ten-minute demo and Q&A, docs/TEST_CASES.md for verification, and docs/CREDITS.md for asset credits.

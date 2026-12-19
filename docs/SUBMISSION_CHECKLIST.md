@@ -7,14 +7,14 @@
 | 20% CRUD, database design | JournalController, models/migration, FK, unique pair, snapshots | Create/read/edit/remove and validation |
 | 15% UI, narrative, responsiveness | Three sections, intro, transitions, artwork cards, Tailwind mobile layout | Check desktop/phone |
 | 10% performance, code quality, Git | Projection, pagination, lazy images, fresh cache, components/services, benchmark, initial commits | Measure, review, own genuine commits, push |
-| 5% documentation | README, report, tests, timing evidence, work distribution/AI disclosure | Confirm actual names/section/repo link |
+| 5% documentation | README, report, tests, timing evidence, work distribution/AI disclosure | Review final report |
 | 20% presentation + Q&A | 10-minute script and questions | Understand individual work; rehearse |
 
 - [ ] GitHub repo created, real history visible, final code pushed to main/master at least one day before presentation.
 - [ ] Local app runs against PostgreSQL.
 - [ ] README setup documentation, API/auth/CRUD and credits.
 - [ ] Actual tests and load timings collected.
-- [ ] Report filename Bihag-Alvez-Quisto-BRGW1_FinalProject.pdf (confirm section).
-- [ ] Report includes real repository link, actual work distribution and honest AI disclosure.
+- [ ] Report filename Bihag-Alvez-Quisto-BRGW1_FinalProject.pdf.
+- [x] Report includes the repository link, confirmed group roles and AI disclosure.
 - [ ] PDF submitted through instructor's Google Form.
 - [ ] Demo (10 minutes max + 5 minutes panel Q&A), offline fallback ready.

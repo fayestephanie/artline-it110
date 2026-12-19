@@ -23,4 +23,4 @@ Deterministic PHPUnit cases mock third-party HTTP and use bundled actual assets.
 
 For demo: add “The use of contrast guides my eyes to the subject.” Update to “The brushwork and balance of forms are striking.” Remove with confirmation. For isolation use a second browser profile/incognito account.
 
-Run php artisan test (SQLite) or separate artline_test PostgreSQL DB as README describes. Browser evidence goes in docs/evidence. Re-run on group machine before submission.
+Run php artisan test (SQLite) or separate artline_test PostgreSQL DB as README describes. Browser evidence goes in docs/evidence. For repeatability, run the same cases on the presentation machine.
