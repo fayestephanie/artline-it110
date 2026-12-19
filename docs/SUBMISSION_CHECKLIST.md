@@ -15,6 +15,6 @@
 - [ ] README setup documentation, API/auth/CRUD and credits.
 - [ ] Actual tests and load timings collected.
 - [ ] Report filename Bihag-Alvez-Quisto-BRGW1_FinalProject.pdf.
-- [x] Report includes the repository link, confirmed group roles and AI disclosure.
+- [ ] Report includes the repository link, confirmed group roles and AI disclosure.
 - [ ] PDF submitted through instructor's Google Form.
 - [ ] Demo (10 minutes max + 5 minutes panel Q&A), offline fallback ready.

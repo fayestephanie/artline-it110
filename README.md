@@ -4,7 +4,8 @@ IT 110: Web Systems and Technologies | Final Project
 
 Artline is a narrative-driven virtual painting gallery powered by the Cleveland Museum of Art's Open Access API. Visitors explore three chronological chapters and register for a private artwork journal. Journal entries retain a museum metadata snapshot and a personal observation, so they survive external data changes.
 
-Group: Faye Stephanie Bihag, Pauline Alvez, Mary Jane Quisto. Section BRGW1.  
+Group: Faye Stephanie Bihag, Pauline Alvez, Mary Jane Quisto 
+Section: IT110 - BRGW1  
 Repository: [https://github.com/fayestephanie/artline-it110](https://github.com/fayestephanie/artline-it110)
 
 ## 1. Technology
