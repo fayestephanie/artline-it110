@@ -1,0 +1,18 @@
+
+   PASS  Tests\Feature\ArtlineTest
+  ✓ all three offline chapters have real bundled artwork                 0.33s  
+  ✓ live api is normalized cached then stale on failure                  0.04s  
+  ✓ api pagination uses skip limit and fields                            0.01s  
+  ✓ api failure uses offline seed and honest page limits                 0.01s  
+  ✓ missing api fields are normalized without crashing                   0.01s  
+  ✓ registration hashes password and login logout work                   0.24s  
+  ✓ invalid registration is rejected                                     0.02s  
+  ✓ every crud route requires authentication                             0.01s  
+  ✓ journal create read update delete and server snapshot                0.04s  
+  ✓ duplicate empty overlong and unavailable artwork are rejected        0.03s  
+  ✓ users cannot see edit or delete other users records                  0.02s  
+  ✓ saved snapshot survives api removal or unavailability                0.02s  
+
+  Tests:    12 passed (182 assertions)
+  Duration: 0.83s
+

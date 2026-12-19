@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Artline Final Project Report</title>
+<style>
+@page{size:letter;margin:0}
+:root{--ink:#272a24;--muted:#5f6458;--olive:#353c30;--rust:#964531;--line:#d7d2c5;--pale:#f5f1e8}
+*{box-sizing:border-box}body{margin:0;background:#e5e1d9;font:11pt/1.43 Arial,Helvetica,sans-serif;color:var(--ink)}.sheet{width:8.5in;height:11in;position:relative;padding:.55in .62in .65in;margin:18px auto;background:white;break-after:page;overflow:hidden}.sheet:last-child{break-after:auto}header{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:9px;color:var(--muted);font-size:9pt;letter-spacing:.5px}.brand{font:bold 15pt Georgia,serif;color:var(--olive);letter-spacing:-.6px}.brand span{color:var(--rust)}footer{position:absolute;bottom:.35in;left:.62in;right:.62in;border-top:1px solid var(--line);padding-top:7px;display:flex;justify-content:space-between;font-size:8.6pt;color:var(--muted)}
+h1,h2,h3,h4,p{margin:0}h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal}h1{font-size:43pt;line-height:1.02;letter-spacing:-1.5px}h2{font-size:29pt;line-height:1.13;letter-spacing:-.5px;margin:14px 0 10px}h3{font-size:16pt;line-height:1.2;margin:14px 0 7px}h4{font-size:11pt;margin:10px 0 4px}p{margin:0 0 8px}.subtitle{font-size:17pt;color:var(--rust);font-family:Georgia,serif;margin:8px 0 14px}.kicker{font-size:9pt;font-weight:bold;color:var(--rust);letter-spacing:1.4px;margin:15px 0 8px;text-transform:uppercase}.lead{font-size:12.2pt;line-height:1.45}.muted{color:var(--muted)}.small{font-size:9.5pt;line-height:1.35}.callout{border-left:3px solid var(--rust);padding:11px 13px;background:var(--pale);margin:10px 0}.callout p:last-child{margin:0}.meta{display:grid;grid-template-columns:1.2fr 1fr;gap:15px;padding:13px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:14px 0}.meta b{display:block;text-transform:uppercase;letter-spacing:.6px;font-size:8.5pt;color:var(--rust);margin-bottom:4px}.cover-image{width:100%;height:1.72in;object-fit:cover;object-position:center 43%;display:block;border:1px solid var(--line)}figure{margin:7px 0 12px}figcaption{font-size:9pt;color:var(--muted);margin-top:4px;line-height:1.3}.chapter{padding:9px 11px;border:1px solid var(--line);margin-top:7px;display:grid;grid-template-columns:70px 1fr;gap:9px}.chapter .period{font-weight:bold;color:var(--rust);font-size:10pt}.chapter p{font-size:10pt;margin:2px 0 0}.chapter b{font-size:11pt}
+table{width:100%;border-collapse:collapse;table-layout:fixed;margin:9px 0 14px;font-size:10pt;line-height:1.3}th,td{border:1px solid var(--line);padding:7px 8px;vertical-align:top;text-align:left;overflow-wrap:anywhere}th{background:var(--olive);color:white;font-weight:bold}tbody tr:nth-child(even){background:#f8f6ef}.tight th,.tight td{padding:6px 7px;font-size:9.3pt}.tag{font-size:9pt;font-weight:bold;color:#365b36}.code{font:9.1pt/1.45 Consolas,'Courier New',monospace;background:#f4f3ef;border:1px solid var(--line);padding:10px;overflow-wrap:anywhere;white-space:pre-wrap;margin:8px 0}.flow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;align-items:stretch;margin:9px 0 12px}.step{border:1px solid var(--line);padding:10px;background:#f8f6ef;text-align:center;font-size:10pt}.step strong{display:block;color:var(--rust);margin-bottom:3px}.arrow{color:var(--rust);font-size:12pt;text-align:center;font-weight:bold;margin:2px 0}.diagram{border:1px solid var(--line);padding:10px;margin:8px 0 12px;background:#fbfaf7}.diagram-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:12px}.dbbox{background:white;border:1px solid #b4b6a9;padding:10px;font-size:9.5pt;line-height:1.33}.dbbox b{color:var(--rust);font-size:10pt}.dbbox p{margin:4px 0 0}.two{display:grid;grid-template-columns:1fr 1fr;gap:13px}.screens{display:grid;grid-template-columns:3fr 1fr;gap:9px;align-items:start}.screens img,.screenshot{width:100%;border:1px solid var(--line);display:block}.screens .mobile{max-height:3.1in;object-fit:contain;object-position:top}.journal-shot{height:3.25in;width:100%;object-fit:contain;object-position:left top;border:1px solid var(--line)}.metric{display:grid;grid-template-columns:130px 1fr 60px;align-items:center;gap:10px;font-size:10pt;margin:8px 0}.metric .bar{height:15px;background:#e6e5df;position:relative}.metric .bar span{height:100%;display:block;background:var(--olive)}.metric:first-of-type .bar span{background:var(--rust)}.num{text-align:right;font-variant-numeric:tabular-nums}.check{margin:4px 0;padding-left:20px}.check li{margin:3px 0}.sources{font-size:9.1pt;line-height:1.35;overflow-wrap:anywhere}.sources li{margin:4px 0}a{color:#724231}ol,ul{margin:7px 0;padding-left:22px}li{margin:4px 0}.pending{color:#964531;font-weight:bold}.metric .bar span{min-width:0}.page-ref{font-size:9px;letter-spacing:.1px}
+/* Print layout tuned to leave clear space above each footer. */
+body{font-size:10.5pt;line-height:1.39}
+.sheet{padding:.49in .56in .64in}
+footer{left:.56in;right:.56in;bottom:.3in}
+h1{font-size:37pt;line-height:1.01}
+h2{font-size:27pt;margin:12px 0 8px}
+h3{font-size:15pt;margin:11px 0 6px}
+p{margin-bottom:6px}.lead{font-size:11.5pt}
+.cover-image{height:1.31in}
+.meta{margin:11px 0;padding:10px 0}
+.chapter{padding:7px 10px;margin-top:5px}
+.callout{padding:9px 11px;margin:8px 0}
+.flow{gap:7px;margin:7px 0 9px}.step{padding:7px;font-size:9.5pt}
+.diagram{padding:8px;margin:6px 0 9px}
+.screens img{max-height:2.4in;object-fit:contain;object-position:top}
+.screens .mobile{max-height:2.4in}
+.journal-shot{height:2.25in;object-position:center top}.journal-evidence{display:grid;grid-template-columns:240px 1fr;gap:10px}.journal-detail{height:2.25in;border:1px solid var(--line);background:#f5f1e8 url(evidence/journal-desktop.png) no-repeat -40px -493px;background-size:887px auto}
+figure{margin:5px 0 8px}
+table{margin:7px 0 10px}
+@media print{body{background:white}.sheet{margin:0;box-shadow:none}.sheet:last-child{break-after:auto}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media screen and (max-width:850px){.sheet{margin:0;width:100%;height:auto;min-height:100vh;padding:24px 20px 50px;overflow:visible}.sheet footer{position:static;margin-top:24px}.screens{grid-template-columns:2fr 1fr}.cover-image{height:180px}}
+</style></head><body>
+<section class="sheet">
+<header><div class="brand">artline<span>.</span></div><div>IT 110 · FINAL PROJECT REPORT</div></header>
+<div class="kicker">Web Systems and Technologies</div>
+<h1>Art across<br>the ages.</h1><p class="subtitle">A narrative museum explorer and private artwork journal</p>
+<figure><img class="cover-image" src="../public/artworks/115405.jpg" alt="The Pigeon Tower at Bellevue by Paul Cézanne"><figcaption>Paul Cézanne, <em>The Pigeon Tower at Bellevue</em> (1890), Cleveland Museum of Art, CC0.</figcaption></figure>
+<div class="meta"><div><b>Group members</b>Faye Stephanie Bihag<br>Pauline Alvez<br>Mary Jane Quisto</div><div><b>Section</b>BRGW1 <span class="pending">(confirm)</span><br><b style="margin-top:9px">Repository</b><span class="pending">[Insert actual GitHub URL]</span></div></div>
+<h3>Project overview</h3><p class="lead">Artline turns museum records into a guided visual story. Visitors explore paintings across three periods, compare artistic choices, and save personal observations in a private journal. The application demonstrates full-stack integration, protected content management and responsive design.</p>
+<h3>The narrative journey</h3>
+<div class="chapter"><div class="period">1400–1799</div><div><b>01 Tradition &amp; symbolism</b><p>Consider how paintings represent faith, culture, patronage and inherited techniques.</p></div></div>
+<div class="chapter"><div class="period">1800–1889</div><div><b>02 A changing eye</b><p>Compare landscapes, portraits and everyday subjects alongside evolving ways of seeing.</p></div></div>
+<div class="chapter"><div class="period">1890–1925</div><div><b>03 New possibilities</b><p>Observe differences in color, form, brushwork and individual expression.</p></div></div>
+<p class="small muted" style="margin-top:9px">Ranges follow the museum's sortable creation date; approximate display dates may span chapters. The theme is a guide to comparison, not a universal history of artistic progress.</p>
+<footer><span>Artline · Project overview</span><span>1 / 7</span></footer></section>
+
+<section class="sheet"><header><div class="brand">artline<span>.</span></div><div>TECHNICAL IMPLEMENTATION</div></header>
+<h2>API integration &amp; data reliability</h2>
+<p>The chosen source is the <a href="https://www.clevelandart.org/open-access-api">Cleveland Museum of Art Open Access API</a>. It supports search by date, public-domain/CC0 records, artwork types and image URLs, allowing real paintings to support the chronological story without an API key. The collection provides a large, meaningful source of visual material instead of a static list.</p>
+<h3>Server-side request</h3><p><strong>GalleryService</strong> uses Laravel's HTTP client. Each chapter is parameterized; the response is normalized to ID, title, artist, creation date, technique, image and museum link. Null fields use readable fallback text; allowed image origins and CC0 status are checked. Displayed text is escaped by React.</p>
+<div class="code">GET https://openaccess-api.clevelandart.org/api/artworks/
+type=Painting &amp; cc0=1 &amp; has_image=1
+created_after=1400 &amp; created_before=1799
+orderby=date_sortable asc, accession_number_sortable asc
+limit=6 &amp; skip=(page−1)×6
+fields=id,title,creation_date,creators,technique,images,url,share_license_status,culture</div>
+<h3>Cache and offline decision path</h3>
+<div class="flow"><div class="step"><strong>1 · Fresh cache</strong>Reuse the requested chapter/page for 60 minutes</div><div class="step"><strong>2 · API call</strong>On miss, fetch and validate the response</div><div class="step"><strong>3 · Store response</strong>Write independent fresh and 30-day stale copies</div></div>
+<div class="arrow">If the request fails ↓</div>
+<div class="flow"><div class="step"><strong>Stale cache</strong>Use last successful response, if present</div><div class="step"><strong>Bundled fallback</strong>Six real records per chapter and local JPGs</div><div class="step"><strong>Source label</strong>Live, cache, stale or offline is visibly disclosed</div></div>
+<p>One hour balances freshness with lower request volume because artwork metadata is not highly time-sensitive. The independent 30-day stale cache supports outages. A 60-second short circuit prevents repeated failed requests; forced offline mode is available for rehearsal.</p>
+<h3>Pagination and failure cases</h3><p>Six records per page, API field projection, lazy loading for most artwork images and a local hero reduce unnecessary work. If the current API page is unavailable and uncached, the first-page offline collection remains accessible; later offline pages show an honest empty state. An unavailable image shows a readable placeholder.</p>
+<div class="callout"><strong>Offline evidence:</strong> 18 actual CC0 records and original museum images retrieved December 19, 2026, stored in the repository. The journal uses PostgreSQL even when external data is unreachable.</div>
+<footer><span>Artline · API integration</span><span>2 / 7</span></footer></section>
+
+<section class="sheet"><header><div class="brand">artline<span>.</span></div><div>TECHNICAL IMPLEMENTATION</div></header>
+<h2>Architecture, database &amp; authentication</h2>
+<p><strong>Stack:</strong> Laravel 12 (PHP), PostgreSQL, React 19, Inertia.js 2, Tailwind CSS 4, Vite 7 and Lucide icons. The initial Blade page hosts React; Inertia Links and forms exchange Laravel page props through requests, avoiding traditional full-page navigations.</p>
+<div class="diagram"><div style="text-align:center;background:#353c30;color:white;padding:7px;font-weight:bold">Browser — React + Inertia</div><div class="arrow">↕ GET / POST / PATCH / DELETE</div><div style="text-align:center;background:#eee9dc;padding:7px;font-weight:bold">Laravel routes → web / CSRF / auth middleware → controllers</div><div class="diagram-grid arrow"><span>↓</span><span>↓</span></div><div class="diagram-grid"><div class="dbbox"><b>GalleryService</b><p>HTTP client → CMA API<br>Fresh / stale cache + local fallback</p></div><div class="dbbox"><b>Eloquent / PostgreSQL</b><p>AuthController, JournalController<br>Users, sessions and journal entries</p></div></div></div>
+<h3>Database design</h3>
+<div class="diagram-grid"><div class="dbbox"><b>users (1)</b><p>id PK<br>name, email UNIQUE<br>password (hashed)<br>timestamps</p><p><b>sessions</b><br>id PK; user_id (nullable); payload; IP; user agent; last_activity</p></div><div class="dbbox"><b>journal_entries (many)</b><p>id PK; user_id FK → users.id (cascade delete)<br>artwork_id; chapter; title; artist; artwork_date; medium; image_url; source_url; note; timestamps</p><p>UNIQUE(user_id, artwork_id)<br>INDEX(user_id, updated_at)</p></div></div>
+<p class="small muted" style="margin-top:6px">One user has many journal entries. A museum artwork is identified by external ID; its snapshot is saved, not joined to an external database.</p>
+<h3>Authentication and authorization</h3><p>Registration validates and hashes the password; login uses Laravel's session authentication. A session ID is regenerated after register/login. The HTTP-only session cookie refers to session state stored in PostgreSQL. Inertia's request carries the CSRF token via the XSRF-TOKEN cookie; Laravel verifies it on state-changing routes. Logout invalidates the session and regenerates the CSRF token.</p>
+<p>All journal routes require authentication. Read, edit and delete use the authenticated user's journalEntries relationship. Guessing another account's entry ID returns 404. Create derives ownership from the session and verifies artwork metadata server-side; a database unique constraint prevents duplicate saves.</p>
+<div class="callout small"><strong>Privacy and consistency:</strong> notes remain private; validation rejects empty/overlong notes, invalid IDs and duplicates. A saved snapshot remains readable if the external artwork is edited or removed. This is a local HTTP app; production would require HTTPS, secure cookies and disabled debug mode.</div>
+<footer><span>Artline · System design</span><span>3 / 7</span></footer></section>
+
+<section class="sheet"><header><div class="brand">artline<span>.</span></div><div>UI, NARRATIVE &amp; CRUD</div></header>
+<h2>Responsive gallery and journal</h2>
+<p>A warm gallery palette, Georgia serif headings, framed museum images and a three-card desktop grid support the theme. Content reorganizes into stacked cards and a hamburger menu on mobile. Guided chapter introductions, reflection prompts and transitions turn data into an ordered story.</p>
+<div class="screens"><figure><img src="evidence/gallery-hero.png" alt="Desktop gallery home with chapter navigation"><figcaption>Desktop (1365 × 900): hero, introductory context and chapter navigation.</figcaption></figure><figure><img class="mobile" src="evidence/gallery-mobile-top.png" alt="Mobile gallery at 390 by 844"><figcaption>Mobile (390 × 844): stacked hero, menu and art.</figcaption></figure></div>
+<h3>Private artwork journal</h3><p>Signed-in users add a personal observation, read saved records, revise their note, and remove an entry after confirmation. Success messages explain operations; missing images, validation errors and empty states are handled within the UI.</p>
+<figure><div class="journal-evidence"><img class="journal-shot" src="evidence/journal-desktop.png" alt="Authenticated user journal with artwork and note"><div class="journal-detail" role="img" aria-label="Detail of the saved artwork, revised observation and edit and remove buttons"></div></div><figcaption>Journal screenshot from the browser test (left) and enlarged detail of the revised note and CRUD controls (right).</figcaption></figure>
+<table class="tight"><colgroup><col width="25%"><col width="43%"><col width="32%"></colgroup><thead><tr><th>Operation</th><th>HTTP route</th><th>Validation/access</th></tr></thead><tbody><tr><td>Create</td><td>POST /journal</td><td>Auth, artwork ID, note</td></tr><tr><td>Read</td><td>GET /journal</td><td>Authenticated owner</td></tr><tr><td>Update</td><td>PATCH /journal/{entry}</td><td>Owner + valid note</td></tr><tr><td>Delete</td><td>DELETE /journal/{entry}</td><td>Owner + confirmation UI</td></tr></tbody></table>
+<footer><span>Artline · User interface</span><span>4 / 7</span></footer></section>
+
+<section class="sheet"><header><div class="brand">artline<span>.</span></div><div>QUALITY ASSURANCE</div></header>
+<h2>Test-case results</h2><p>Development verification on December 19, 2026: <strong>12 PHPUnit feature tests passed (182 assertions)</strong> on both a separate PostgreSQL 18.7 test database and temporary SQLite. Tests mock API responses for repeatability. Browser smoke tests exercise the real Laravel/React/PostgreSQL application. The group should rerun on its own presentation machine.</p>
+<table class="tight"><colgroup><col width="7%"><col width="31%"><col width="34%"><col width="28%"></colgroup><thead><tr><th>ID</th><th>Scenario</th><th>Expected</th><th>Actual</th></tr></thead><tbody>
+<tr><td>T01</td><td>Offline chapters and invalid pages</td><td>Six works each; invalid route/page 404</td><td><span class="tag">PASS</span> assets found; correct errors</td></tr>
+<tr><td>T02</td><td>Fetch, repeat, expire cache, HTTP 503</td><td>Live → cache → stale</td><td><span class="tag">PASS</span> correct source and call count</td></tr>
+<tr><td>T03</td><td>Page 2</td><td>skip=6, limit=6, projection</td><td><span class="tag">PASS</span> query verified</td></tr>
+<tr><td>T04</td><td>API fail without cache</td><td>Bundled page; no false next page</td><td><span class="tag">PASS</span> correct fallback</td></tr>
+<tr><td>T05</td><td>Missing metadata</td><td>Readable fallback; null image</td><td><span class="tag">PASS</span> normalized safely</td></tr>
+<tr><td>T06</td><td>Register/login/logout</td><td>Hash, valid auth, wrong password rejected</td><td><span class="tag">PASS</span> session/auth assertions</td></tr>
+<tr><td>T07</td><td>Invalid registration</td><td>Errors; no user</td><td><span class="tag">PASS</span> no record</td></tr>
+<tr><td>T08</td><td>Unauthenticated CRUD</td><td>Redirect to login</td><td><span class="tag">PASS</span> all routes protected</td></tr>
+<tr><td>T09</td><td>Owner CRUD; forged input</td><td>Correct owner and snapshot; update/remove</td><td><span class="tag">PASS</span> database assertions</td></tr>
+<tr><td>T10</td><td>Duplicate, invalid note or artwork</td><td>Input rejected; data retained</td><td><span class="tag">PASS</span> all validation errors</td></tr>
+<tr><td>T11</td><td>Access another user's entry</td><td>Private list; update/delete 404</td><td><span class="tag">PASS</span> owner entry unchanged</td></tr>
+<tr><td>T12</td><td>External record removed</td><td>Saved snapshot survives</td><td><span class="tag">PASS</span> no HTTP during journal read</td></tr>
+<tr><td>B01</td><td>Desktop; chapters and pagination</td><td>Cards, paging and SPA navigation</td><td><span class="tag">PASS</span> window state retained</td></tr>
+<tr><td>B02</td><td>Register, CRUD, logout and login in browser</td><td>Successful operations; guest redirect</td><td><span class="tag">PASS</span> real UI flow</td></tr>
+<tr><td>B03</td><td>Mobile at 390px</td><td>No horizontal overflow; menu works</td><td><span class="tag">PASS</span> browser assertion</td></tr>
+</tbody></table>
+<p class="small">Evidence: <strong>docs/evidence/test-results-postgresql.txt</strong>, <strong>test-results-sqlite.txt</strong>, <strong>browser-results.json</strong>, screenshots and benchmark JSON. Source: tests/Feature/ArtlineTest.php and docs/smoke.mjs.</p>
+<footer><span>Artline · Test evidence</span><span>5 / 7</span></footer></section>
+
+<section class="sheet"><header><div class="brand">artline<span>.</span></div><div>PERFORMANCE &amp; CHALLENGES</div></header>
+<h2>Performance comparison</h2>
+<p>A controlled baseline requested 24 full records without server cache and displayed eager-loaded cards. The optimized configuration requested six projected records, lazy-loaded most images and used a one-hour cache. Three baseline, cold and warm samples were measured using fresh headless Chromium contexts at 1365 × 900 on the development environment with Laravel and PostgreSQL, December 19, 2026. Values are medians in milliseconds; DCL = DOMContentLoaded.</p>
+<table><colgroup><col width="28%"><col width="14%"><col width="20%"><col width="18%"><col width="20%"></colgroup><thead><tr><th>Mode / source</th><th>TTFB (ms)</th><th>DCL (ms)</th><th>Window load (ms)</th><th>First card ready (ms)</th></tr></thead><tbody>
+<tr><td>Baseline / live</td><td class="num">6,066</td><td class="num">6,151</td><td class="num">6,291</td><td class="num">6,332</td></tr>
+<tr><td>Optimized cold / live</td><td class="num">4,348</td><td class="num">4,433</td><td class="num">4,498</td><td class="num">4,517</td></tr>
+<tr><td>Optimized warm / cache</td><td class="num">119</td><td class="num">191</td><td class="num">250</td><td class="num">354</td></tr>
+</tbody></table>
+<h3>First card ready, median seconds</h3>
+<div class="metric"><strong>Baseline</strong><div class="bar"><span style="width:100%;background:#964531"></span></div><span class="num">6.332 s</span></div><div class="metric"><strong>Optimized cold</strong><div class="bar"><span style="width:71.34%"></span></div><span class="num">4.517 s</span></div><div class="metric"><strong>Optimized warm</strong><div class="bar"><span style="width:5.59%"></span></div><span class="num">0.354 s</span></div>
+<p style="margin-top:13px">The median first-card-ready time was 28.7% lower in the cold optimized mode and 94.4% lower in the warm mode relative to the controlled baseline. Warm cache avoided the external request. The baseline is a comparison implementation, not a historical measurement of a previously submitted version.</p>
+<div class="callout small"><strong>Measurement qualification:</strong> the baseline's 18 additional remote images failed to load in this execution environment; cold/warm first-page images were bundled and loaded. Timing results reflect actual browser navigation and gallery readiness, not an equal successful image-load comparison. Re-run on the group laptop with its network; include source labels, raw samples and screenshot evidence. See docs/evidence/benchmark-results.json. </div>
+<h3>Challenges and implemented solutions</h3>
+<table class="tight"><colgroup><col width="38%"><col width="62%"></colgroup><thead><tr><th>Challenge</th><th>Solution</th></tr></thead><tbody>
+<tr><td>Large dataset and inconsistent fields</td><td>Filter at API, paginate, normalize fields, show text/image fallbacks.</td></tr>
+<tr><td>External API downtime and changed records</td><td>Fresh/stale cache, bundled CC0 first pages, and persistent journal snapshots.</td></tr>
+<tr><td>Ownership and duplicate records</td><td>Auth middleware, relationship-scoped lookups, trusted metadata, validation and unique DB pair.</td></tr>
+<tr><td>Responsive image frames</td><td>Contain entire artwork in its fixed aspect-ratio frame, layout reflow and mobile menu; browser test.</td></tr>
+</tbody></table>
+<footer><span>Artline · Performance evidence</span><span>6 / 7</span></footer></section>
+
+<section class="sheet"><header><div class="brand">artline<span>.</span></div><div>PROJECT DELIVERY</div></header>
+<h2>Work distribution &amp; submission</h2>
+<p class="callout small"><strong>Proposed assignments, not yet confirmed as completed contributions:</strong> update the following table to accurately reflect each member's actual work and Git commits before submitting.</p>
+<table><colgroup><col width="31%"><col width="34%"><col width="35%"></colgroup><thead><tr><th>Member</th><th>Proposed role</th><th>Responsibilities to confirm</th></tr></thead><tbody>
+<tr><td>Faye Stephanie Bihag</td><td>Project Lead / QA; Technical Lead (Backend)</td><td>Laravel, PostgreSQL, API/auth, validation, coordination and test review.</td></tr>
+<tr><td>Pauline Alvez</td><td>Technical Lead (Frontend)</td><td>React/Inertia pages, interactive forms, responsive behavior, demo.</td></tr>
+<tr><td>Mary Jane Quisto</td><td>Documentation &amp; Styling Lead</td><td>Report, UI styling, evidence capture, README and presentation preparation.</td></tr>
+</tbody></table>
+<h3>Repository and setup</h3><p><strong>GitHub:</strong> <span class="pending">[Insert actual repository URL after creation and push]</span>. The source package includes the complete Laravel project, Composer and npm lockfiles, README.md, setup directions, tests, documentation and initial AI-assisted Git commits. Each member should add genuine review and contribution commits. Push the final main/master branch at least one day before presentation.</p>
+<h3>AI / borrowed material disclosure</h3><p>ChatGPT assisted the project concept, code scaffolding, implementation, test creation, documentation and development verification. The group must review, understand, personalize, test and accurately disclose its own contributions; no individual completion claims are presumed. The Laravel 12 skeleton is MIT-licensed and adapted from the official repository; React, Inertia, Tailwind, Vite, Lucide and Playwright are open-source dependencies.</p>
+<h3>Source and asset credits</h3>
+<ul class="sources"><li>Cleveland Museum of Art. <a href="https://www.clevelandart.org/open-access-api">Open Access API</a> and <a href="https://www.clevelandart.org/open-access">Open Access terms</a>. Original museum images and metadata from CC0 records, retrieved Dec. 19, 2026.</li><li>Laravel. <a href="https://github.com/laravel/laravel/tree/12.x">Official Laravel 12 skeleton</a> (MIT) and <a href="https://laravel.com/docs/12.x">Laravel documentation</a>.</li><li>Inertia.js. <a href="https://inertiajs.com/">Official documentation</a>. React adapter for server-driven SPAs.</li><li>Course project brief: IT 110 Final Project - Activity Design; supplied by instructor.</li></ul>
+<div class="callout small"><strong>Finalize before submission:</strong> confirm section (BRGW1), repository link, actual group responsibilities, rerun tests and timings on local laptop and update evidence as necessary. Submit PDF as Bihag-Alvez-Quisto-BRGW1_FinalProject.pdf (adjust section if different). Rehearse the 10-minute live demonstration and 5-minute Q&amp;A using docs/DEMO_GUIDE.md. Have offline data ready.</div>
+<footer><span>Artline · Project delivery</span><span>7 / 7</span></footer></section>
+</body></html>

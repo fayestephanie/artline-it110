@@ -1,0 +1,52 @@
+[
+  {
+    "test": "Desktop gallery",
+    "actual": "Artwork cards and introduction rendered",
+    "pass": true
+  },
+  {
+    "test": "Live pagination",
+    "actual": "Page 2 and previous-page navigation worked",
+    "pass": true
+  },
+  {
+    "test": "Inertia SPA navigation",
+    "actual": "Chapter 2 and 3 changed without reloading window",
+    "pass": true
+  },
+  {
+    "test": "Registration",
+    "actual": "Registered and authenticated; My journal visible",
+    "pass": true
+  },
+  {
+    "test": "Create + read",
+    "actual": "New entry visible in journal",
+    "pass": true
+  },
+  {
+    "test": "Update",
+    "actual": "Revised note displayed",
+    "pass": true
+  },
+  {
+    "test": "Delete",
+    "actual": "Cancel preserved record; confirmed delete removed it",
+    "pass": true
+  },
+  {
+    "test": "Logout, route protection, login",
+    "actual": "Guest redirected, invalid credentials rejected, valid login restored access",
+    "pass": true
+  },
+  {
+    "test": "Client errors",
+    "actual": "No uncaught browser page errors",
+    "pass": true
+  },
+  {
+    "test": "Mobile responsiveness",
+    "actual": "390px width fits; hamburger menu and sign-in route work",
+    "pass": true
+  }
+]
